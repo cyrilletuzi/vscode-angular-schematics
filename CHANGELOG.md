@@ -1,5 +1,9 @@
 # Change Log
 
+## [8.3.2] - 2026-12-07
+
+- Update dependencies to fix a security issue in `minimatch`
+
 ## [8.3.1] - 2026-11-17
 
 - Update dependencies to fix a security issue in a subdependency (`minimatch`)
